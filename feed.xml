@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Ads formatVersion="3" target="Avito.ru">
+  <Ad>
+    <Id>gloves-v1</Id>
+    <Address>Россия, Пермь</Address>
+    <Category>Одежда, обувь, аксессуары</Category>
+    <GoodsType>Аксессуары</GoodsType>
+    <Apparel>Перчатки и варежки</Apparel>
+    <Brand>Buffalo</Brand>
+    <Color>Коричневый</Color>
+    <Gender>Унисекс</Gender>
+    <CountryExpedition>Россия</CountryExpedition>
+    <AdType>Товар приобретен на продажу</AdType>
+    <Condition>Б/у</Condition>
+    <Title>Кожаные перчатки Premium Buffalo, размер 10</Title>
+    <Description><![CDATA[<p>Для работы на улице и в мастерской: коричневые кожаные перчатки, размер 10. На бирке указано Premium Buffalo. Пальцы прошиты, манжета со сборкой. Состояние: хорошее, есть потёртости. Цена по согласованию. Самовывоз в Перми, отправка по России возможна.</p>]]></Description>
+    <Size>10</Size>
+    <Price>1500</Price>
+    <Images><Image url="https://pfrlexa1-ctrl.github.io/avito-feed/img/images.jpg"/></Images>
+  </Ad>
+</Ads>
