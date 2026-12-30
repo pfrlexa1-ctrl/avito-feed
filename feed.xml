@@ -1,21 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Ads formatVersion="3" target="Avito.ru">
   <Ad>
-    <Id>gloves-v1</Id>
-    <Address>Россия, Пермь</Address>
-    <Category>Одежда, обувь, аксессуары</Category>
-    <GoodsType>Аксессуары</GoodsType>
-    <Apparel>Перчатки и варежки</Apparel>
-    <Brand>Buffalo</Brand>
-    <Color>Коричневый</Color>
-    <Gender>Унисекс</Gender>
-    <CountryExpedition>Россия</CountryExpedition>
-    <AdType>Товар приобретен на продажу</AdType>
-    <Condition>Б/у</Condition>
-    <Title>Кожаные перчатки Premium Buffalo, размер 10</Title>
-    <Description><![CDATA[<p>Для работы на улице и в мастерской: коричневые кожаные перчатки, размер 10. На бирке указано Premium Buffalo. Пальцы прошиты, манжета со сборкой. Состояние: хорошее, есть потёртости. Цена по согласованию. Самовывоз в Перми, отправка по России возможна.</p>]]></Description>
-    <Size>10</Size>
-    <Price>1500</Price>
-    <Images><Image url="https://pfrlexa1-ctrl.github.io/avito-feed/img/images.jpg"/></Images>
+    <Id>voditel_bc-v1-kirov</Id>
+    <Address>Россия, Кировская область, Киров</Address>
+    <Category>Вакансии</Category>
+    <Industry>[Транспорт, логистика]</Industry>
+    <Profession>Водитель-экспедитор</Profession>
+    <Title>Водитель категории B/C</Title>
+    <Description><![CDATA[<p>Ищем водителя B/C в команду грузоперевозок. Рейс начинается с предрейсового осмотра: машина должна быть исправна, и следить за этим вам. Дальше межгород и регионы, а по пути вы ведёте путевую документацию и сдаёте отчёт по рейсу. Маршруты идут по Уралу и Прикамью.</p><p>Подойдёте, если есть права B и C и стаж от 1 года, а ездили на среднетоннажном транспорте. К длинным рейсам нужно быть готовым.</p><p>Возможны командировки в Донецкую и Луганскую Народные Республики (по согласованию).</p><p>Город: Кировская область</p><p>Зарплата: 500 000 ₽ в месяц</p><p>График: 2/2</p>]]></Description>
+    <EmploymentType>Постоянная</EmploymentType>
+    <JobType>Сменный</JobType>
+    <ShiftType><Option>2 / 2</Option></ShiftType>
+    <Experience>Более 1 года</Experience>
+    <SalaryRange>500000</SalaryRange>
+    <PayPeriod>в месяц</PayPeriod>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
   </Ad>
 </Ads>
